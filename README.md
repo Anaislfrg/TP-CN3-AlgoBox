@@ -23,3 +23,7 @@ Ce projet a été réalisé dans le cadre du TP CN3 afin de mettre en pratique l
 2. Ouvrir le logiciel **AlgoBox**.
 3. Cliquer sur **Ouvrir** et sélectionner `src/calcul_moyenne.algo`.
 4. Cliquer sur **Tester l'algorithme** puis sur **Lancer l'algorithme**.
+
+## Dernières mises à jour
+- Ajout de la condition `SI / SINON` pour afficher **Admis** (moyenne ≥ 10) ou **Ajourné** (moyenne < 10).
+- Version finale vérifiée (`v1.0`).
