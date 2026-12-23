@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Algo>
-    <description texte="Calcul de la moyenne de deux notes" courant="AFFICHER &quot;La moyenne est : &quot;"/>
+    <description texte="Calcul de la moyenne et verification admission" courant="FIN_SINON"/>
     <extension extnom="inactif"/>
     <fonction fctetat="inactif" fctcode=""/>
     <F2 F2para="" F2etat="inactif" F2defaut="" F2lignes=""/>
@@ -18,6 +18,16 @@
         <item algoitem="moyenne PREND_LA_VALEUR (note1+note2)/2" code="5#moyenne#(note1+note2)/2#pasliste"/>
         <item algoitem="AFFICHER &quot;La moyenne est : &quot;" code="4#La moyenne est : #0"/>
         <item algoitem="AFFICHER moyenne" code="3#moyenne#1#pasliste"/>
+        <item algoitem="SI (moyenne>=10) ALORS" code="6#moyenne>=10">
+            <item algoitem="DEBUT_SI" code="7#debutsi"/>
+            <item algoitem="AFFICHER &quot;Resultat : Admis&quot;" code="4#Resultat : Admis#1"/>
+            <item algoitem="FIN_SI" code="8#finsi"/>
+            <item algoitem="SINON" code="9#sinon">
+                <item algoitem="DEBUT_SINON" code="10#debutsinon"/>
+                <item algoitem="AFFICHER &quot;Resultat : Ajourne&quot;" code="4#Resultat : Ajourne#1"/>
+                <item algoitem="FIN_SINON" code="11#finsinon"/>
+            </item>
+        </item>
     </item>
     <item algoitem="FIN_ALGORITHME" code="102#finalgo"/>
 </Algo>
